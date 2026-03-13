@@ -37,5 +37,5 @@ function Clear-KindleShortcuts {
 }
 
 Clear-KindleShortcuts
-Remove-DesktopShortcut -Names @("Kindle", "Claude", "Zoom", "Postman")
+Remove-DesktopShortcut -Names @("Kindle", "Claude", "Zoom Workplace", "Postman")
 Write-Host "Finished"
